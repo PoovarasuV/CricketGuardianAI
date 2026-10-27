@@ -1,0 +1,22 @@
+cat >> .gitignore <<'EOF'
+
+# macOS and Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Datasets and generated outputs
+cricket_dataset/
+runs/
+
+# Large YOLO model weights (download separately if needed)
+yolo11n-pose.pt
+yolo11x-pose.pt
+yolov8m-pose.pt
+yolov8n-pose.pt
+EOF
