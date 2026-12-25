@@ -1,19 +1,20 @@
-# macOS
-.DS_Store
-
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
 .env
 .env.*
 !.env.example
-
-# Datasets and generated outputs
-cricket_dataset/
-runs/
-
-# YOLO model weights
+node_modules/
+.next/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+.DS_Store
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.coverage
 *.pt
+*.pth
 *.onnx
+*.h5
+*.keras
